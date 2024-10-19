@@ -21,7 +21,8 @@ See also [troubleshooting note](Troubleshooting.md#virtual-displays-for-gameplay
 ## IGDB Api
 To find additional information about the game that is displayed in the user interface (UI), I use the IGDB API.
 
-*If you do not want to display this information, you can skip this step. However, this will require changes to the codebase, because if the identifier or token from the service is not found, the program will give an error at startup.
+*If you do not want to display this information, you can skip this step. However, this will require changes to the codebase, because if the identifier or token from the service is not found, the program will give an error `panic()`
+at startup.
 I tried to arrange the code base as carefully as possible.
 Here are the places that will require editing:`internal/adatpers/igdb` and `internal/usecase/scanner`*
 
