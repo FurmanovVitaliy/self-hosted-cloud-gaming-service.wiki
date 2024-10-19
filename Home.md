@@ -8,4 +8,5 @@ All known problems, troubleshooting, and updates will appear here as well.
 - [Installation](Installation.md)
 - [Configuration](Configuration.md)
 - [Code Deep Dive](CodeDeepDive.md)
+- [Troubleshooting](Troubleshooting.md)
 
