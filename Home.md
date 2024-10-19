@@ -1,12 +1,10 @@
-Welcome to the self-hosted-cloud-gaming-service wiki!
-Here you will find all the necessary information for installing, configuring, and using Pixel Cloud.
+# Pixel Cloud
+I am excited to present my project, which I have been working on for the past year. It represents my personal take on cloud gaming and was inspired by projects like Google Stadia and Microsoft XCloud. The main idea of the project is to provide users with the ability to run AAA games on thin clients (such as phones, tablets, and PCs without graphics cards needed for complex graphical computations) through cloud technologies.
 
-All known problems, troubleshooting, and updates will appear here as well. 
-
-## Contents
-- [Notes](Notes.md)
-- [Installation](Installation.md)
-- [Configuration](Configuration.md)
-- [Code Deep Dive](CodeDeepDive.md)
-- [Troubleshooting](Troubleshooting.md)
-
+## Content
+- [Home](Home)
+- [Notes](Notes)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Code Deep Dive](CodeDeepDive)
+- [Troubleshooting](Troubleshooting)
