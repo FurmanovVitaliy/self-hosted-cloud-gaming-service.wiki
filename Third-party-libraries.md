@@ -1,0 +1,20 @@
+This project uses third-party libraries, which are subject to their own licenses:
+The following third-party libraries are used in this project, each licensed under their respective licenses. Please refer to the links for more details about the individual licenses.
+
+- **uinput** (v0.0.0-20240425081052-3f90f2ee6365): [MIT License](https://opensource.org/licenses/MIT) - Created by [Benjamin Dahlmanns](https://github.com/FurmanovVitaliy/uinput)
+- **igdb** (v2.0.0-alpha.4): [MIT License](https://opensource.org/licenses/MIT) - Created by [Henry Sarabia](https://github.com/Henry-Sarabia/igdb)
+- **docker** (v27.3.1+incompatible): [Apache-2.0 License](https://www.apache.org/licenses/LICENSE-2.0) - Developed by [Moby Team](https://github.com/moby/moby)
+- **gin** (v1.10.0): [MIT License](https://opensource.org/licenses/MIT) - Developed by [Gin Team](https://github.com/gin-gonic/gin)
+- **golang-jwt** (v4.5.0): [MIT License](https://opensource.org/licenses/MIT) - Developed by [GoLang Team](https://github.com/golang-jwt/jwt)
+- **gorilla/websocket** (v1.5.3): [BSD-2-Clause License](https://opensource.org/licenses/BSD-2-Clause) - Developed by [Gorilla Team](https://github.com/gorilla/websocket)
+- **golang-evdev** (v0.0.0-20220815104727-7e27d6ce89b6): [BSD-3-Clause License](https://opensource.org/licenses/BSD-3-Clause) - Created by [Georgi Valkov](https://github.com/gvalkov/golang-evdev)
+- **cleanenv** (v1.5.0): [MIT License](https://opensource.org/licenses/MIT) - Developed by [Ilya Kaznacheev](https://github.com/ilyakaznacheev/cleanenv)
+- **pgx** (v4.18.3): [MIT License](https://opensource.org/licenses/MIT) - Developed by [Jack Christensen](https://github.com/jackc/pgx)
+- **httprouter** (v1.3.0): [BSD-3-Clause License](https://opensource.org/licenses/BSD-3-Clause) - Developed by [Julien Schmidt](https://github.com/julienschmidt/httprouter)
+- **webrtc** (v4.0.0-beta.33): [MIT License](https://opensource.org/licenses/MIT) - Developed by [Pion Team](https://github.com/pion/webrtc)
+- **cors** (v1.11.1): [MIT License](https://opensource.org/licenses/MIT) - Developed by [Olivier Poitrey](https://github.com/rs/cors)
+- **fuzzy** (v0.1.1): [MIT License](https://opensource.org/licenses/MIT) - Developed by [Sahil Muthoo](https://github.com/sahilm/fuzzy)
+- **logrus** (v1.9.3): [MIT License](https://opensource.org/licenses/MIT) - Developed by [Simon Eskildsen](https://github.com/sirupsen/logrus)
+- **mongo-driver** (v1.16.1): [Apache-2.0 License](https://www.apache.org/licenses/LICENSE-2.0) - Developed by [MongoDB Team](https://github.com/mongodb/mongo-go-driver)
+- **crypto** (v0.28.0): [BSD-3-Clause License](https://opensource.org/licenses/BSD-3-Clause) - Developed by [GoLang Team](https://github.com/golang/crypto)
+- **mgo** (v2.0.0-20190816093944-a6b53ec6cb22): [BSD-2-Clause License](https://opensource.org/licenses/BSD-2-Clause) - Developed by [MGO Team](http://labix.org/mgo)
